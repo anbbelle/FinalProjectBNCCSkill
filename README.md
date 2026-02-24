@@ -37,7 +37,7 @@ portfolio/
 ```
 
 ## Live URL
-[Coming soon — deployed via Vercel/Netlify]
+https://darmaningmaria-portofolio.vercel.app/
 
 ## Contact
 - GitHub: [github.com/anbbelle](https://github.com/anbbelle)
