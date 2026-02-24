@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Darmaning Maria Anabelle Kristian — Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <a href="#home" class="logo">Darmaning Maria <span>Anabelle Kristian</span></a>
+    <div class="header-right">
+      <nav id="nav-links">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button id="dark-toggle" aria-label="Switch to dark mode" title="Toggle dark mode">☾</button>
+      <button id="hamburger" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section id="home">
+    <div class="hero-content">
+      <p class="hero-tag">Computer Science Student</p>
+      <h1>
+        From Zero<br>
+        to <em>Something</em>
+      </h1>
+      <p class="hero-sub">
+        Hi, I'm Darmaning Maria Anabelle Kristian, a Computer Science student 
+        currently learning programming and exploring the world of technology — 
+        one project at a time.
+      </p>
+      <a href="#projects" class="btn">View My Work</a>
+      <a href="#contact" class="btn btn-outline">Get In Touch</a>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <p class="section-label">About Me</p>
+    <h2>Code, Logic, &amp; <em>Curiosity</em></h2>
+    <div class="about-grid">
+      <div class="about-bio">
+        <p>
+          I'm a Computer Science student who is still in the early stages of 
+          learning, but genuinely curious about how technology works. So far, 
+          my studies have introduced me to programming in C and Python, as well 
+          as building simple web pages with HTML and CSS.
+        </p>
+        <p>
+          I enjoy the process of figuring things out — whether it's debugging 
+          code, understanding how data flows through a program, or trying to 
+          make an interface look a little cleaner. I don't always get it right 
+          the first time, but I find that's usually where the learning happens.
+        </p>
+        <p>
+          Outside of coding, I've started exploring Figma to get a feel for 
+          UI/UX design. It's something I'm just beginning to pick up, but I find 
+          it interesting to think about how design and functionality work together.
+        </p>
+      </div>
+      <div class="skills-list">
+        <div class="skill-item">
+          <span class="skill-name">C</span>
+          <div class="skill-bar" style="--w: 60%"></div>
+          <span class="skill-pct">60%</span>
+        </div>
+        <div class="skill-item">
+          <span class="skill-name">Figma</span>
+          <div class="skill-bar" style="--w: 50%"></div>
+          <span class="skill-pct">50%</span>
+        </div>
+        <div class="skill-item">
+          <span class="skill-name">Python</span>
+          <div class="skill-bar" style="--w: 30%"></div>
+          <span class="skill-pct">30%</span>
+        </div>
+        <div class="skill-item">
+          <span class="skill-name">HTML</span>
+          <div class="skill-bar" style="--w: 30%"></div>
+          <span class="skill-pct">30%</span>
+        </div>
+        <div class="skill-item">
+          <span class="skill-name">JavaScript</span>
+          <div class="skill-bar" style="--w: 20%"></div>
+          <span class="skill-pct">20%</span>
+        </div>
+        <div class="skill-item">
+          <span class="skill-name">PHP</span>
+          <div class="skill-bar" style="--w: 20%"></div>
+          <span class="skill-pct">20%</span>
+        </div>
+        <div class="skill-item">
+          <span class="skill-name">Laravel</span>
+          <div class="skill-bar" style="--w: 20%"></div>
+          <span class="skill-pct">20%</span>
+        </div>
+        <div class="skill-item">
+          <span class="skill-name">MySQL</span>
+          <div class="skill-bar" style="--w: 20%"></div>
+          <span class="skill-pct">20%</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects">
+    <p class="section-label">Selected Work</p>
+    <h2>Projects &amp; <em>Builds</em></h2>
+    <div class="projects-grid">
+
+      <article class="card">
+        <span class="card-num">01</span>
+        <p class="card-tag">C · File I/O</p>
+        <h3>Financeku — Personal Finance Tracker</h3>
+        <p>
+          A terminal-based app for tracking personal finances, built in C. 
+          Users can register, log in, and record income or expense transactions 
+          by category. It also has a dashboard, monthly report, transaction 
+          history, and a search feature. All data is saved to a file so it 
+          doesn't disappear when the program closes.
+        </p>
+        <a href="https://github.com/anbbelle/FinalProjectPDM" target="_blank" class="card-link">View Project →</a>
+      </article>
+
+      <article class="card">
+        <span class="card-num">02</span>
+        <p class="card-tag">C · File I/O</p>
+        <h3>Car Rental System</h3>
+        <p>
+          A terminal-based car rental app written in C, made as a group project. 
+          Car owners can list their vehicles, and customers can browse, book, 
+          or cancel rentals. It also tracks rental history and has a simple 
+          verification flow. Data is stored in text files to keep records 
+          between sessions.
+        </p>
+        <a href="https://github.com/anbbelle/FinalProjectAlgo" target="_blank" class="card-link">View Project →</a>
+      </article>
+
+      <article class="card">
+        <span class="card-num">03</span>
+        <p class="card-tag">HTML · CSS · Node.js · JavaScript</p>
+        <h3>Harry Potter Movie Collection</h3>
+        <p>
+          A themed web app for browsing a Harry Potter movie collection, 
+          built with HTML, CSS, and Node.js. The design uses a Gryffindor 
+          color palette (deep red, gold, parchment). Users can browse the 
+          collection and add new entries. This was my first project 
+          connecting a front-end interface to a simple back-end server.
+        </p>
+        <a href="https://github.com/anbbelle/SinarDigital_BE_MiniProject1_Darmaning-Maria-Anabelle-Kristian_5" target="_blank" class="card-link">View Project →</a>
+      </article>
+
+      <article class="card">
+        <span class="card-num">04</span>
+        <p class="card-tag">Node.js · Express · Prisma · MySQL</p>
+        <h3>Product Management System</h3>
+        <p>
+          A web app for managing products and categories, built with Node.js 
+          and Express. Features include adding, editing, and deleting products 
+          with image uploads, category management, search, and pagination. 
+          Data is stored in MySQL using Prisma as the ORM.
+        </p>
+        <a href="https://github.com/anbbelle/SinarDigital_BE_MiniProject2_Darmaning-Maria-Anabelle-Kristian_5" target="_blank" class="card-link">View Project →</a>
+      </article>
+
+      <article class="card">
+        <span class="card-num">05</span>
+        <p class="card-tag">Laravel · PHP · MySQL</p>
+        <h3>Library Management System</h3>
+        <p>
+          A web-based library system built with Laravel. It handles books, 
+          categories, members, and borrowing records — including a return 
+          feature and borrowing history per member. This was my first time 
+          using Laravel, so the main learning was around how MVC structure, 
+          routing, and database migrations work in a PHP framework.
+        </p>
+        <a href="https://github.com/anbbelle/Mid-Project-Back-End-Darmaning-Maria-Anabelle-Kristian" target="_blank" class="card-link">View Project →</a>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <p class="section-label">Contact</p>
+    <h2>Let's <em>Connect</em></h2>
+    <div class="contact-grid">
+      <div class="contact-info">
+        <p>
+          I'm open to collaboration, internship opportunities, or simply a good 
+          conversation about technology and design. Feel free to reach out through 
+          the form or directly via email.
+        </p>
+        <div class="divider"></div>
+        <p class="contact-detail">
+          Email
+          <a href="mailto:darmaningmaria@gmail.com">darmaningmaria@gmail.com</a>
+        </p>
+        <p class="contact-detail" style="margin-top:1rem;">
+          Location
+          <a href="https://maps.google.com/?q=Malang,Indonesia" target="_blank">Malang, Indonesia</a>
+        </p>
+      </div>
+      <form>
+        <div class="form-group">
+          <label for="name">Full Name</label>
+          <input type="text" id="name" name="name" placeholder="Your name" required />
+        </div>
+        <div class="form-group">
+          <label for="email">Email Address</label>
+          <input type="email" id="email" name="email" placeholder="your@gmail.com" required />
+        </div>
+        <div class="form-group">
+          <label for="subject">Subject</label>
+          <input type="text" id="subject" name="subject" placeholder="What's this about?" />
+        </div>
+        <div class="form-group">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" placeholder="Your message here..."></textarea>
+        </div>
+        <button type="submit" class="btn submit-btn">Send Message</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>&copy; 2026 Darmaning Maria Anabelle Kristian.</p>
+    <div class="footer-links">
+      <a href="https://github.com/anbbelle">GitHub</a>
+      <a href="https://www.linkedin.com/in/darmaning-maria-anabelle-kristian-a89624384/">LinkedIn
+      </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
